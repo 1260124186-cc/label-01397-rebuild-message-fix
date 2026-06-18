@@ -1,0 +1,38 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/detail",
+    "pages/scanResult/scanResult",
+    "pages/batchList/batchList",
+    "pages/greenTrace/greenTrace",
+    "pages/webview/webview"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#2E8B57",
+    "navigationBarTitleText": "桂花茶溯源",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F5F5F5",
+    "enablePullDownRefresh": false
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置将用于显示产地地图及导航功能"
+    },
+    "scope.userLocationBackground": {
+      "desc": "你的位置将用于产地地图持续导航"
+    },
+    "scope.writePhotosAlbum": {
+      "desc": "保存分享卡片和溯源证书到你的相册"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation",
+    "openLocation",
+    "getFuzzyLocation"
+  ],
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
